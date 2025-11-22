@@ -1,0 +1,11 @@
+DROP TABLE IF EXISTS `user_peds`;
+
+CREATE TABLE `user_peds` (
+    `identifier` VARCHAR(50) NOT NULL,
+    `ped_model` VARCHAR(100) NOT NULL,
+    `is_permanent` TINYINT(1) NOT NULL DEFAULT 0,
+    `last_login` DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    `outfit_index` INT NOT NULL DEFAULT 0,
+    `expires_at` DATETIME DEFAULT NULL,
+    PRIMARY KEY (`identifier`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
